@@ -12,11 +12,18 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+        # //test karnay kay liye kay file exist karti hai ya nahi
+
       - name: Validate HTML files
         run: test -f index.html
 
+        # //test karnay kay liye kay file exist karti hai ya nahi
       - name: Validate JS files
         run: test -f script.js
+
+        # //test karnay kay liye kay code theek hai ya nahi
+      - name: Validate JS code
+        run: node --check script.js
 
      
          
