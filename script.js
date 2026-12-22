@@ -1,1 +1,1 @@
-console.log('Hey, World! This is a sample 
+console.log('Hey, World! This is a sample ')
