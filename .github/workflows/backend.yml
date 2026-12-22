@@ -1,0 +1,16 @@
+name: backend
+
+on: 
+    push:
+
+jobs:
+    second-job:
+         runs-on: ubuntu-latest
+         steps:
+            - name: "welcome"
+              run: echo "welcome to the code step by step"
+    third-job:
+         runs-on: ubuntu-latest
+         steps:
+            - name: "bye"
+              run: echo "see you later"
