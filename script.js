@@ -1,1 +1,1 @@
-console.log('Hey, World! This is a sample script for GitHub Actions.');
+consol('Hey, World! This is a sample script for GitHub Actions.');
