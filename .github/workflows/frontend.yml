@@ -1,7 +1,7 @@
 name: frontend
 
 on:
-  push:
+   workflow_dispatch:
 
 jobs:
   first-job:
