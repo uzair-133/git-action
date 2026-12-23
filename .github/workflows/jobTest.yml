@@ -1,0 +1,39 @@
+name: JobTest
+
+on:
+  push:
+
+jobs:
+  validate-html:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate HTML files
+        run: test -f index.html
+
+  validate-js:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate JS files
+        run: test -f script.js
+
+  validate-code:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate JS code
+        run: node --check script.js
+
+        # validate html code
+      - name: Validate html code
+        run: npx htmlhint index.html
