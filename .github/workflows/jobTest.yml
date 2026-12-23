@@ -1,7 +1,10 @@
 name: JobTest
 
 on:
-  push:
+  workflow_run:
+    workflows: [frontend]
+    types:
+      - completed
 
 jobs:
   validate-html:
