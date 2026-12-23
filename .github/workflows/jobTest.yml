@@ -25,6 +25,7 @@ jobs:
         run: test -f script.js
 
   validate-code:
+    # sequntial jon bannay kay liye need ka use kartay hai kay pehlay validate-html aur validate-js job complete ho jaye phir ye  validate code wali job run ho
     needs: [validate-html,validate-js]
     runs-on: ubuntu-latest
 
